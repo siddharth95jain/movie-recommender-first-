@@ -1,0 +1,21 @@
+# virtual environment
+venv/
+
+# too large for GitHub
+similarity.pkl
+
+# temporary files
+__pycache__/
+.ipynb_checkpoints/
+
+# secrets
+.env
+.streamlit/secrets.toml
+
+# raw dataset
+*.csv
+
+
+
+
+movie_recommendation_first_trial/
