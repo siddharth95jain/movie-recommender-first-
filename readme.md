@@ -1,5 +1,5 @@
 # Movie Recommendation System
-
+[Live demo](https://d23pf7w2agwh9e5h4khdeg.streamlit.app/)
 A web app that suggests 5 movies similar to the one you pick.
 
 ## How it works
